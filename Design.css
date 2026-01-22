@@ -1,0 +1,87 @@
+/* Design.css */
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 20px; 
+    background: #f9f9f9; 
+}
+
+h1 { 
+    text-align: center; 
+    margin-bottom: 30px; 
+}
+
+.gallery { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 15px; 
+    justify-content: center; 
+}
+
+.product { 
+    width: 250px; 
+    cursor: pointer; 
+    text-align: center; 
+}
+
+.product img { 
+    width: 100%; 
+    border-radius: 8px; 
+    transition: transform 0.2s; 
+}
+
+.product img:hover { 
+    transform: scale(1.05); 
+}
+
+.price { 
+    margin-top: 5px; 
+    font-weight: bold; 
+    color: #e74c3c; 
+}
+
+    /* Lightbox */
+#lightbox { 
+    display: none; 
+    position: fixed; 
+    top:0; 
+    left:0; 
+    width:100%; 
+    height:100%; 
+    background: rgba(0,0,0,0.8); 
+    justify-content:center; 
+    align-items:center; 
+    z-index: 1000; 
+}
+
+#lightbox img { 
+    max-width: 80%; 
+    max-height: 80%; 
+    border-radius:8px; 
+}
+
+.arrow { 
+    position: absolute; 
+    top:50%; 
+    font-size: 2em; 
+    color:white; 
+    cursor:pointer; 
+    user-select:none; 
+    
+}
+
+#prev { 
+    left:20px; 
+}
+
+#next { 
+    right:20px; 
+}
+
+#close { 
+    position:absolute; 
+    top:20px; 
+    right:30px; 
+    font-size:2em; 
+    color:white; 
+    cursor:pointer; 
+}
